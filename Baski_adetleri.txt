@@ -1,0 +1,26 @@
+﻿ÖNCE ON_TEST içindeki mastarı dene. Kılavuz ilk dosyada.
+
+1  x  01_Taban.stl
+1  x  02_Kayma_halkasi.stl
+1  x  03_Doner_tabla.stl
+3  x  04_Servo_cerceve.stl
+3  x  05_Servo_besik.stl
+1  x  06_Pazu_tahrik.stl
+1  x  07_Pazu_destek.stl
+1  x  08_Onkol_tahrik.stl
+1  x  09_Onkol_destek.stl
+1  x  10_Bilek_tahrik.stl
+1  x  11_Bilek_destek.stl
+1  x  12_Paralel_govde.stl
+2  x  13_Kisa_19.stl
+2  x  14_Uzun_26_5.stl
+1  x  15_Disli_surucu.stl
+2  x  16_Pazu_kapak.stl
+2  x  17_Onkol_kapak.stl
+1  x  18_Disli_takipci.stl
+2  x  19_Paralel_kol.stl
+1  x  20_Parmak_A.stl
+1  x  21_Parmak_B.stl
+3  x  22_Kablo_kanali.stl
+
+16 ve 17 isteğe bağlı. Boyut birimi mm.
